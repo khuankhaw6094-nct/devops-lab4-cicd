@@ -1,4 +1,4 @@
-vname: Build, Test, Deploy Pages & Docker Hub
+name: Build, Test, Deploy Pages & Docker Hub
 
 on:
   push:
